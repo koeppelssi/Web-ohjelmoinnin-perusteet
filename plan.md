@@ -1,64 +1,46 @@
-# Suunnitelma: Autokorjaamo Hakolan verkkosivut
+# Verkkosivuehdotus: Autokorjaamo Hakola
 
-## Asiakas
-Isän ja pojan pieni korjaamo Kauhavalla (yhteyshenkilö Pertti Hakola).
+## 1. Tavoite ja vaatimukset
+Saatte nyt paljon puheluita, joissa tiedot jäävät puutteellisiksi. Tavoitteena on, että asiakas voi lähettää huoltopyynnön verkossa ja antaa kaikki tiedot kerralla.
 
-**Ongelma:** puheluissa tiedot jäävät puutteellisiksi.
-**Ratkaisu:** verkkolomake, jolla asiakas lähettää huoltopyynnön. Korjaamo soittaa takaisin ja vahvistaa ajan.
+Pyyntöön tulevat rekisterinumero, vian kuvaus, yhteystiedot ja toivottu päivä. Lomakkeen pitää huomata virheet ja kertoa selvästi, kun pyyntö on valmis. Lisäksi sivulla näkyvät palvelut suuntaa-antavine hintoineen ja aukioloajat. Värit ovat tumma viininpunainen, lämmin valkoinen ja vadelmanpunainen korostus. Lomake ja ulkoasu rakennetaan myöhemmissä vaiheissa.
 
-## Sivut
+## 2. Kävijät ja heidän tehtävänsä
+- **Työmatka-ajaja**, jonka autosta kuuluu outo ääni, etsii puhelimella nopeasti, miten saa ajan. Puhelinnumeron ja yhteydenoton pitää löytyä heti.
+- **Maanviljelijä**, jonka maatalousajoneuvo tarvitsee korjausta, haluaa tietää, korjaatteko sellaisia. Siksi asia kerrotaan jo etusivulla.
+- **Pakettiautoa käyttävä pienyrittäjä** vertaa hintoja ja suunnittelee huoltopäivää. Hän tarvitsee selvän palveluluettelon ja aukioloajat.
 
-### 1. Etusivu (`index.html`)
-- Lyhyt esittely korjaamosta
-- Henkilö-, paketti- ja maatalousajoneuvot
-- Selvä painike "Lähetä huoltopyyntö"
-- Aukioloajat: arkisin, lauantaisin sopimuksen mukaan
+## 3. Sivukartta
+- **Etusivu (index.html):** kertoo yhdellä lauseella, keitä olette, ja ohjaa palveluihin ja yhteystietoihin.
+- **Meistä (about.html):** kertoo isän ja pojan korjaamosta Kauhavalla.
+- **Palvelut (listing.html):** huollot, jarrut, renkaat, katsastuskuntoon laitto ja yleiset korjaukset hintoineen.
+- **Yhteystiedot (contact.html):** osoite, puhelinnumero, sähköposti ja myöhemmin huoltopyyntölomake.
 
-### 2. Palvelut ja hinnat (`palvelut.html`)
-- Huollot, jarrut, renkaat, katsastuskuntoon laitto, yleiset korjaukset
-- Suuntaa-antavat hinnat, esim. "alkaen X €"
-- Asiakas ei antanut hintoja, joten käytä esimerkkihintoja ja merkitse ne sellaisiksi
+## 4. Rautalankamallit
+Mallit näyttävät, mitä puhelimen näytöllä on ja missä järjestyksessä. Tärkein asia on ylimpänä.
 
-### 3. Huoltopyyntö (`huoltopyynto.html`)
+![Etusivu puhelimella](wireframes/index-mobiili.png)
 
-| Kenttä | Tarkistus |
-|---|---|
-| Rekisterinumero | Pakollinen. Sisältää kirjaimia ja numeroita, esim. ABC-123. Puhelinnumero ei kelpaa. |
-| Vian kuvaus | Pakollinen, ei saa olla pelkkiä välilyöntejä |
-| Nimi | Pakollinen |
-| Puhelinnumero | Pakollinen, koska korjaamo soittaa takaisin |
-| Sähköposti | Vapaaehtoinen. Jos täytetty, pitää näyttää sähköpostilta. |
-| Toivottu päivä | Pakollinen. Ei mennyt päivä eikä sunnuntai. Lauantaista huomautus "sopimuksen mukaan". |
+![Palvelusivu puhelimella](wireframes/listing-mobiili.png)
 
-- Virheilmoitus näkyy kentän vieressä ja kertoo, miten virhe korjataan
-- Täytetyt tiedot eivät katoa virheen takia
-- Onnistumisesta selvä viesti: "Pyyntö on valmis. Soitamme ja vahvistamme ajan."
-- Sähköpostilähetystä **ei tarvitse tehdä**, IT-kumppani liittää sen myöhemmin
+## 5. Kolme oikeaa sivustoa
+- [Autokorjaamo Kauhava](https://autokorjaamokauhava.fi): paikallinen korjaamo. Huomioni: [kirjoita, mistä pidät]
+- [KPK-Korjaamo](https://www.kpk-korjaamo.fi): korjaamo Härmässä. Huomioni: [kirjoita, mistä pidät]
+- [Ylihärmän Huolto](https://www.maki-ikola.fi): korjaamo Ylihärmässä. Huomioni: [kirjoita, mistä pidät]
 
-## Ulkoasu
+## 6. Sävy ja kolme ydinviestiä
+Sävy on rehellinen, selkeä ja paikallinen. Puhumme asiakkaalle tavallisella kielellä ilman ammattisanoja.
 
-| Käyttö | Väri |
-|---|---|
-| Teksti (tumma viininpunainen) | `#3b1f2b` |
-| Tausta (lämmin valkoinen) | `#fbf4ee` |
-| Korostus, painikkeet (vadelmanpunainen) | `#b23a48` |
+1. Pieni korjaamo, jossa isä ja poika tekevät työn.
+2. Korjaamme henkilöautot, pakettiautot ja maatalousajoneuvot.
+3. Lähetä pyyntö, niin soitamme ja vahvistamme ajan.
 
-- Sama ylävalikko kaikilla sivuilla
-- Toimii myös puhelimella
-- Iso, helppolukuinen teksti
+## 7. Mitä tarvitsemme teiltä
+Tarvitsemme osoitteen, puhelinnumeron, sähköpostin ja tarkat aukioloajat. Tarvitsemme myös palveluiden hinnat, lyhyen kertomuksen korjaamosta ja muutaman valokuvan.
 
-## Työjärjestys
-1. Lue kurssin API-ohjeet (asiakasnumero `customer=4`) ja tehtävänanto
-2. Tee sivujen runko ja valikko (HTML)
-3. Lisää värit ja asettelu (CSS)
-4. Lisää palvelut ja hinnat (API:sta, jos ohjeet niin sanovat)
-5. Tee lomake
-6. Lisää tarkistukset (JavaScript)
-7. Testaa
+Sillä välin käytämme selvästi merkittyjä esimerkkitietoja, keksittyjä hintoja, täytetekstiä ja ilmaisia kuvia.
 
-## Testaa ainakin nämä
-- [ ] Tyhjä lomake ei mene läpi
-- [ ] Eilinen päivä antaa virheen
-- [ ] Puhelinnumero rekisterikentässä antaa virheen
-- [ ] Oikein täytetty lomake näyttää valmis-viestin
-- [ ] Sivut toimivat kapealla näytöllä
+## 8. Seuraavat vaiheet
+Ensin hyväksytte tämän suunnitelman. Sitten teemme neljä sivua ja julkaisemme ne verkkoon.
+
+Sen jälkeen lisäämme värit ja asettelun, huoltopyyntölomakkeen sekä tiedot kurssin rajapinnasta (palvelu, josta sivu hakee tietoja). Lopuksi varmistamme, että sivusto toimii puhelimella, näppäimistöllä ja ruudunlukijalla.
